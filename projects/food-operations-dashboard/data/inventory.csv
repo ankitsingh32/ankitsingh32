@@ -1,0 +1,10 @@
+date,outlet,ingredient,closing_stock_kg,reorder_level_kg,unit_cost_per_kg
+2025-11-24,Central,Paneer,8.5,10,320
+2025-11-24,Central,Potato,22,15,35
+2025-11-24,Airport,Paneer,12,10,320
+2025-11-25,Central,Paneer,7.2,10,320
+2025-11-25,Central,Potato,12,15,35
+2025-11-25,Airport,Paneer,9.4,10,320
+2025-11-26,Central,Paneer,6.8,10,320
+2025-11-26,Central,Potato,13,15,35
+2025-11-26,Airport,Paneer,8.7,10,320
