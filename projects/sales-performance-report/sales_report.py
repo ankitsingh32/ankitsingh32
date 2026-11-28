@@ -31,10 +31,10 @@ def read_sales(path):
 
 
 def summarize(rows, key_fields):
-    totals = defaultdict(lambda: {"transactions": 0, "quantity": 0.0, "net_sales": 0.0})
+    totals = defaultdict(lambda: {"sales_rows": 0, "quantity": 0.0, "net_sales": 0.0})
     for row in rows:
         key = tuple(row[field] for field in key_fields)
-        totals[key]["transactions"] += 1
+        totals[key]["sales_rows"] += 1
         totals[key]["quantity"] += row["quantity_value"]
         totals[key]["net_sales"] += row["net_sales_value"]
     return totals
@@ -44,7 +44,7 @@ def write_summary(path, key_fields, totals):
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as output:
         writer = csv.writer(output)
-        writer.writerow(key_fields + ["transactions", "quantity", "net_sales"])
+        writer.writerow(key_fields + ["sales_rows", "quantity", "net_sales"])
         for key, values in sorted(totals.items()):
             writer.writerow(list(key) + [
                 values["transactions"],
