@@ -34,6 +34,16 @@ I’m a Computer Science Engineering graduate and Data Analyst at **Express Vent
 - **[MHS Lead Generator](https://github.com/ankitsingh32/MHS-lead-gen)** — Responsive lead-generation landing page with a multi-step form and business workflow integrations.
 - **[Java Chat Application](https://github.com/ankitsingh32/ChatApplication_Using_java)** — Real-time chat application project using Java Swing and WebSockets.
 
+### Operations analytics demos
+
+I also built these runnable portfolio demos using **synthetic data** to represent common reporting workflows. They are independent projects and do not use company or Focus Prism ERP data.
+
+- **[Food Operations Dashboard](projects/food-operations-dashboard/)** — sales, COGS, food cost, critical stock, grammage variance, and wastage.
+- **[ERP-to-BI Data Quality Checker](projects/erp-bi-data-quality-checker/)** — checks CSV extracts for missing values, duplicate IDs, invalid dates, and numeric issues.
+- **[Sales Performance Report](projects/sales-performance-report/)** — generates daily, category, and item summaries that can be opened in Excel, Power BI, or Tableau.
+
+See the [project index](projects/README.md) for setup instructions.
+
 ### Education
 
 **B.Tech, Computer Science Engineering**  
