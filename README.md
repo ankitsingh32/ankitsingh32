@@ -8,7 +8,7 @@
 ---
 
 <h2>💡 About Me</h2>
-<p align="justify" style="font-family: 'Roboto', sans-serif; font-size: 16px; color: #444;">I am a passionate and detail-oriented <strong>Computer Science Engineer</strong> with expertise in <strong>Data Science, Machine Learning, and Artificial Intelligence</strong>. I thrive on solving complex challenges through <strong>data analysis, predictive modeling, and visualization</strong>. Currently, I have completed my <strong>B.Tech in Computer Science Engineering</strong> at <strong>Babu Banarasi Das Engineering College Lucknow</strong> (2021 - <em> 2025</em>).</p>
+<p align="justify" style="font-family: 'Roboto', sans-serif; font-size: 16px; color: #444;">I am a <strong>Computer Science Engineer</strong> and a <strong>Data Analyst at Express Ventures Private Limited</strong>. I work with Clarity Software and Display, synchronizing Focus Prism ERP data with BI to create clear, useful business reports. My work includes daily critical stock monitoring, cost of goods sold (COGS) and food cost control, grammage and wastage tracking, and sales analysis. I present findings in a simple, understandable way so teams can see business needs and issues and make informed decisions. I completed my <strong>B.Tech in Computer Science Engineering</strong> at <strong>Babu Banarasi Das Engineering College Lucknow</strong> (2021–2025).</p>
 
 ---
 
