@@ -1,0 +1,5 @@
+transaction_id,date,outlet,item,quantity,net_sales
+TX-1001,2025-11-24,Central,Paneer Bowl,2,1200
+TX-1002,2025-11-24,Airport,Masala Dosa,1,350
+TX-1003,2025-11-25,Central,Masala Dosa,3,1050
+TX-1004,2025-11-25,Airport,Paneer Bowl,2,1200
