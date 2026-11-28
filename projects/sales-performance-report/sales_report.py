@@ -66,7 +66,7 @@ def main():
     write_summary(output / "item_sales.csv", ["outlet", "item"], summarize(rows, ["outlet", "item"]))
 
     total_sales = sum(row["net_sales_value"] for row in rows)
-    print(f"Transactions: {len(rows)}")
+    print(f"Sales rows: {len(rows)}")
     print(f"Net sales: {total_sales:.2f}")
     print(f"Reports written to: {output.resolve()}")
 
