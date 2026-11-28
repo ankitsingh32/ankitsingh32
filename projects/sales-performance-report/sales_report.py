@@ -47,7 +47,7 @@ def write_summary(path, key_fields, totals):
         writer.writerow(key_fields + ["sales_rows", "quantity", "net_sales"])
         for key, values in sorted(totals.items()):
             writer.writerow(list(key) + [
-                values["transactions"],
+                values["sales_rows"],
                 f"{values['quantity']:.2f}",
                 f"{values['net_sales']:.2f}",
             ])
