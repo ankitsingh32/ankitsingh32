@@ -1,0 +1,9 @@
+date,outlet,category,item,quantity,unit_price,discount
+2025-11-24,Central,Main Course,Paneer Bowl,2,600,0
+2025-11-24,Airport,South Indian,Masala Dosa,1,350,0
+2025-11-24,Central,Beverage,Masala Chaas,3,120,20
+2025-11-25,Central,Main Course,Paneer Bowl,1,600,0
+2025-11-25,Airport,Main Course,Veg Thali,2,450,50
+2025-11-25,Central,South Indian,Masala Dosa,2,350,0
+2025-11-26,Airport,Beverage,Masala Chaas,4,120,0
+2025-11-26,Central,Main Course,Veg Thali,3,450,25
