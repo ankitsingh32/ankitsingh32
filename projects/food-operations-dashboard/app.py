@@ -88,7 +88,7 @@ menu = visible.groupby("menu_item").agg(
     wastage_g=("wastage_g", "sum"),
 ).sort_values("wastage_g", ascending=False)
 menu["avg_variance_g"] = menu["actual_grammage_g"] - menu["standard_grammage_g"]
-tables[0].dataframe(menu.round(1), use_container_width=True)
+tables[0].dataframe(menu.round(1), width="stretch")
 
 tables[1].subheader("Critical stock")
 if critical.empty:
@@ -97,8 +97,8 @@ else:
     tables[1].dataframe(
         critical[["ingredient", "closing_stock_kg", "reorder_level_kg", "unit_cost_per_kg"]],
         hide_index=True,
-        use_container_width=True,
+        width="stretch",
     )
 
 st.subheader("Filtered operations data")
-st.dataframe(visible.sort_values("date", ascending=False), hide_index=True, use_container_width=True)
+st.dataframe(visible.sort_values("date", ascending=False), hide_index=True, width="stretch")
