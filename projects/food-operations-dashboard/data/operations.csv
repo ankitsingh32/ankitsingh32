@@ -1,0 +1,9 @@
+date,outlet,menu_item,quantity_sold,sales_amount,cogs_amount,standard_grammage_g,actual_grammage_g,wastage_g
+2025-11-24,Central,Paneer Bowl,42,25200,9900,180,194,420
+2025-11-24,Central,Masala Dosa,55,19250,5775,120,124,310
+2025-11-24,Airport,Paneer Bowl,31,18600,7440,180,183,260
+2025-11-25,Central,Paneer Bowl,46,27600,10810,180,188,380
+2025-11-25,Central,Masala Dosa,61,21350,6405,120,118,280
+2025-11-25,Airport,Paneer Bowl,35,21000,8190,180,187,300
+2025-11-26,Central,Paneer Bowl,39,23400,9360,180,192,390
+2025-11-26,Airport,Masala Dosa,48,16800,5376,120,123,240
